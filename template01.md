@@ -4,7 +4,8 @@ LECTURE NOTE TEMPLATE
 <!-- for example: Lecture 2: Virtualization-->
 
 ## Lecture Notes
-<!-- your notes relevant to the lecture but not general enough to fit in any one chapter or topic, more freeform notes go here, avoid bloat in this section
+<!-- overview of lecture, observations from the instructor, takeaways etc :)
+your notes relevant to the lecture but not general enough to fit in any one chapter or topic, more freeform notes go here, avoid bloat in this section
 example: lab discussion, comments made by the instructor-->
 
 ## Chapter
